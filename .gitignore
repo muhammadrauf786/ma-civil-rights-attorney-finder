@@ -1,0 +1,15 @@
+*.py[cod]
+*$py.class
+.env
+output/
+checkpoint.json
+*.csv
+*.xlsx
+.vscode/
+.idea/
+*.log
+venv/
+node_modules/
+.agent/
+.gemini/
+.DS_Store
